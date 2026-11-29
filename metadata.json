@@ -1,0 +1,6 @@
+{
+  "name": "የሻሸመኔ ከተማ አስተዳደር — የሙስና መጠቆምያ ሥርዓት",
+  "description": "ለሻሸመኔ ከተማ አስተዳደር የከንቲባ ጽሕፈት ቤት የተዘጋጀ የሰራተኞች የሙስና መጠቆምያ፣ የቢሮዎች ማስተዳደሪያ እና በ11 ቁልፎች የሚከፈት ወርሃዊ ሪፖርት ሥርዓት",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
